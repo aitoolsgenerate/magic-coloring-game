@@ -1,0 +1,6 @@
+{
+  "name": "Magic Coloring Game",
+  "description": "A magical interactive coloring studio for kids aged 3-12 with 33 coloring pages across 8 themes, glitter and rainbow brushes, gradients, sound effects, and saved artwork gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
